@@ -1,0 +1,8 @@
+{
+  "name": "EXAMINEX",
+  "description": "AI-Powered Examination Pattern Analyzer. Analyze previous-year question papers, track topic frequency, compare yearly trends, and generate study insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
